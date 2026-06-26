@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Quest</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">LA TUA AVVENTURA QUOTIDIANA</p>
+        <h1>Daily <span>Quest</span></h1>
+        <p class="subtitle">Completa le missioni, guadagna XP e conquista la giornata.</p>
+      </div>
+
+      <div class="level-card">
+        <span>Livello</span>
+        <strong id="level">1</strong>
+      </div>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span>⚡ XP Totali</span>
+        <strong id="xp">0 XP</strong>
+      </div>
+
+      <div class="stat-card">
+        <span>✅ Missioni</span>
+        <strong id="completed">0 / 0</strong>
+      </div>
+
+      <div class="stat-card">
+        <span>🔥 Streak di oggi</span>
+        <strong id="streak">0</strong>
+      </div>
+    </section>
+
+    <section class="progress-section">
+      <div class="progress-label">
+        <span>Progresso giornaliero</span>
+        <span id="progressText">0%</span>
+      </div>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+    </section>
+
+    <section class="new-task">
+      <h2>Aggiungi una missione</h2>
+
+      <form id="taskForm">
+        <input
+          id="taskInput"
+          type="text"
+          placeholder="Es. Studiare 30 minuti..."
+          maxlength="60"
+          required
+        />
+        <button type="submit">+ Aggiungi</button>
+      </form>
+    </section>
+
+    <section class="quest-section">
+      <div class="section-title">
+        <h2>Missioni di oggi</h2>
+        <button id="resetBtn" class="reset-btn">Reset giornata</button>
+      </div>
+
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+
+    <p id="emptyMessage" class="empty-message">
+      Nessuna missione attiva. Aggiungine una e inizia la tua quest.
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
